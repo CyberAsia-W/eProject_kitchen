@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="description" content="Kitchen Elegance - Modern cookware and appliances">
+  <title>Kitchen Elegance</title>
+
+  <!-- Bootstrap & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg" style="background-color: #e4ecdf;">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.jpg" alt="Logo" style="height: 45px; margin-right: 10px;">
+        <span style="font-weight: 700; color: #3b4a3e;">Kitchen Elegance</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html" style="color:#3b4a3e;">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" style="color:#3b4a3e;">About</a></li>
+
+          <!-- Dropdown Menu -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false" style="color:#3b4a3e;">
+              Categories
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="categoriesDropdown" style="min-width: 250px;">
+              <!-- Cookware -->
+              <li>
+                <a class="dropdown-item toggle-sub" href="#" data-target="#cookwareList">Cookware</a>
+                <ul class="submenu list-unstyled ps-3 collapse" id="cookwareList">
+                  <li><a class="dropdown-item" href="#">Cooking Pots</a></li>
+                  <li><a class="dropdown-item" href="#">Cooking Pans</a></li>
+                  <li><a class="dropdown-item" href="#">Frying Pans</a></li>
+                  <li><a class="dropdown-item" href="#">Cookware Sets</a></li>
+                  <li><a class="dropdown-item" href="#">Tawas</a></li>
+                </ul>
+              </li>
+
+              <!-- Refrigeration -->
+              <li>
+                <a class="dropdown-item toggle-sub" href="#" data-target="#refrigerationList">Refrigeration</a>
+                <ul class="submenu list-unstyled ps-3 collapse" id="refrigerationList">
+                  <li><a class="dropdown-item" href="#">Freezers</a></li>
+                  <li><a class="dropdown-item" href="#">Refrigerators</a></li>
+                </ul>
+              </li>
+
+              <!-- Appliances -->
+              <li>
+                <a class="dropdown-item toggle-sub" href="#" data-target="#appliancesList">Appliances</a>
+                <ul class="submenu list-unstyled ps-3 collapse" id="appliancesList">
+                  <li><a class="dropdown-item" href="#">Blenders</a></li>
+                  <li><a class="dropdown-item" href="#">Toasters</a></li>
+                  <li><a class="dropdown-item" href="#">Coffee Makers</a></li>
+                </ul>
+              </li>
+
+              <!-- Food Storage -->
+              <li>
+                <a class="dropdown-item toggle-sub" href="#" data-target="#storageList">Food Storage</a>
+                <ul class="submenu list-unstyled ps-3 collapse" id="storageList">
+                  <li><a class="dropdown-item" href="#">Spice Jars</a></li>
+                  <li><a class="dropdown-item" href="#">Storage Bags</a></li>
+                  <li><a class="dropdown-item" href="#">Lunch Boxes</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="gallery.html" style="color:#3b4a3e;">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" style="color:#3b4a3e;">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HomeChef Smart Navbar</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #3b4a3e;
+      padding: 15px 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #a3b18a;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* Search bar */
+    .search-bar {
+      position: relative;
+      flex: 1;
+      max-width: 500px;
+      margin: 0 40px;
+    }
+
+    .search-bar input {
+      width: 100%;
+      padding: 10px 45px 10px 15px;
+      border-radius: 30px;
+      border: none;
+      outline: none;
+      background-color: #f1f1f1;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .search-bar input:focus {
+      background-color: white;
+      box-shadow: 0 0 10px #a3b18a;
+      transform: scale(1.03);
+    }
+
+    .search-bar i {
+      position: absolute;
+      right: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #3b4a3e;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    /* Buttons */
+    .auth-buttons {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .auth-buttons button {
+      background-color: transparent;
+      border: 2px solid #a3b18a;
+      color: #a3b18a;
+      padding: 8px 18px;
+      border-radius: 25px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .auth-buttons button:hover {
+      background-color: #a3b18a;
+      color: #3b4a3e;
+    }
+
+    /* Popup for no result */
+    .popup {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background-color: #3b4a3e;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 10px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">HomeChef</div>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search for products...">
+      <i class="fa fa-search" id="searchBtn"></i>
+    </div>
+
+    <div class="auth-buttons" id="authButtons">
+      <button id="loginBtn">Login</button>
+      <button id="signupBtn">Sign Up</button>
+    </div>
+  </nav>
+
+  <div class="popup" id="popup"></div>
+
+  <script>
+    // 🔍 Simulated product list across pages
+    const products = [
+      { name: "Blender", page: "appliances.html" },
+      { name: "Frying Pan", page: "cookware.html" },
+      { name: "Toaster", page: "appliances.html" },
+      { name: "Storage Box", page: "storage.html" },
+      { name: "Coffee Maker", page: "appliances.html" }
+    ];
+
+    const searchInput = document.getElementById('searchInput');
+    const searchBtn = document.getElementById('searchBtn');
+    const popup = document.getElementById('popup');
+
+    function showPopup(text) {
+      popup.textContent = text;
+      popup.style.display = 'block';
+      setTimeout(() => popup.style.display = 'none', 2000);
+    }
+
+    function searchProduct() {
+      const query = searchInput.value.toLowerCase();
+      const found = products.find(p => p.name.toLowerCase().includes(query));
+
+      if (found) {
+        window.location.href = found.page; // redirect to that page
+      } else {
+        showPopup("No result found ❌");
+      }
+    }
+
+    searchBtn.addEventListener('click', searchProduct);
+    searchInput.addEventListener('keypress', e => {
+      if (e.key === 'Enter') searchProduct();
+    });
+
+    // 🧑‍💻 Simple login system (front-end)
+    const loginBtn = document.getElementById('loginBtn');
+    const signupBtn = document.getElementById('signupBtn');
+    const authButtons = document.getElementById('authButtons');
+
+    function updateAuthState() {
+      const user = localStorage.getItem('user');
+      if (user) {
+        authButtons.innerHTML = `
+          <span style="color:#a3b18a;">Welcome, ${user}</span>
+          <button id="accountBtn">My Account</button>
+          <button id="logoutBtn">Logout</button>
+        `;
+        document.getElementById('logoutBtn').onclick = () => {
+          localStorage.removeItem('user');
+          updateAuthState();
+        };
+      }
+    }
+
+    loginBtn.onclick = () => {
+      const name = prompt("Enter your username:");
+      if (name) {
+        localStorage.setItem('user', name);
+        updateAuthState();
+      }
+    };
+
+    signupBtn.onclick = () => {
+      const name = prompt("Create your username:");
+      if (name) {
+        localStorage.setItem('user', name);
+        updateAuthState();
+      }
+    };
+
+    updateAuthState();
+  </script>
+
+
+
+
+
+  <!-- Carousel -->
+  <div id="carouselExample" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/cc1.webp" class="d-block w-100" style="height: 90vh;" alt="Kitchen 1">
+      </div>
+      <div class="carousel-item">
+        <img src="images/cc4.jpg" class="d-block w-100" style="height: 90vh;" alt="Kitchen 2">
+      </div>
+      <div class="carousel-item">
+        <img src="images/cc3.jpg" class="d-block w-100" style="height: 90vh;" alt="Kitchen 3">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+<h1 class="text-center text-warning mt-5">Our Products</h1>
+  <!--Card -->
+<div class="container">
+  <div class="row">
+    <div class="col-4">
+        <div class="card my-5 mx-auto" style="width: 18rem;">
+    <img src="images/up10.avif" class="card-img-top" alt="Upcoming Product">
+    <div class="card-body text-center">
+      <h5 class="card-title">New Collection</h5>
+      <p class="card-text">Upgeade your kitchen with our latest juicers and mixers.   Powerful performance, and perfect blending-ideal for your daily health routine.</p>
+      <a href="#" class="btn btn-dark text-warning">Learn More</a>
+    </div>
+  </div>
+    </div>
+        <div class="col-4">
+        <div class="card my-5 mx-auto" style="width: 18rem;">
+    <img src="images/upcoming8.jpg" class="card-img-top" alt="Upcoming Product">
+    <div class="card-body text-center">
+      <h5 class="card-title">New Collection</h5>
+      <p class="card-text">Cook like a pro with our modern and efficient ovens.   From baking to roasting, enjoy evenly cooked meals every time.</p>
+      <a href="#" class="btn btn-dark text-warning">Learn More</a>
+    </div>
+  </div>
+    </div>
+        <div class="col-4">
+        <div class="card my-5 mx-auto" style="width: 18rem;">
+    <img src="images/upcoming7.webp" class="card-img-top" alt="Upcoming Product">
+    <div class="card-body text-center">
+      <h5 class="card-title">New Collection</h5>
+      <p class="card-text">Bring innovation to your home with our latest kitchen appliances. Smart, style and reliable, Everything your modern kitchen needs.</p>
+      <a href="#" class="btn btn-dark text-warning">Learn More</a>
+    </div>
+  </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  body {
+    background-color: #3b4a3e; /* sage green */
+  }
+</style>
+
+
+  <!-- JS for submenu toggle -->
+  <script>
+    document.querySelectorAll('.toggle-sub').forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(btn.dataset.target);
+        const isOpen = target.classList.contains('show');
+        document.querySelectorAll('.submenu').forEach(sub => sub.classList.remove('show'));
+        document.querySelectorAll('.toggle-sub').forEach(el => el.classList.remove('active'));
+        if (!isOpen) {
+          target.classList.add('show');
+          btn.classList.add('active');
+        }
+      });
+    });
+  </script>
+
+  <!-- Discount Section -->
+<section class="discount-section">
+  <div class="discount-container">
+    <div class="discount-text">
+      <h2>🔥 Big Sale is Live!</h2>
+      <p>Get up to <span>50% OFF</span> on selected kitchen essentials.</p>
+      <a href="shop.html" class="discount-btn">Shop Now</a>
+    </div>
+    <div class="discount-image">
+      <img src="images/imgdd.png" alt="Discount Offer">
+      
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo + About -->
+    <div class="footer-about">
+      <img src="images/logo.jpg" alt="HomeChef Logo" class="footer-logo">
+      <p>HomeChef Appliances brings premium quality kitchen essentials to make your cooking faster, easier, and smarter.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="catagories">catagories</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+      <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+      <p><i class="fa-solid fa-envelope"></i> info@homechef.com</p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 HomeChef Appliances | All Rights Reserved</p>
+  </div>
+</footer>
+
+<!-- Font Awesome CDN -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

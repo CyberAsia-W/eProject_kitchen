@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Title</title>
+</head>
+<body>
+      
+<nav class="navbar navbar-expand-lg" style="background-color: #e4ecdf;">
+  <div class="container-fluid">
+    <!-- Left side logo -->
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.jpg" alt="Logo" style="height: 45px; margin-right: 10px;">
+      <span style="font-weight: 700; color: #3b4a3e;">Kitchen Elegance</span>
+    </a>
+
+    <!-- Mobile toggle button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Right side links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html" style="color:#3b4a3e;">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="about.html" style="color:#3b4a3e;">About</a>
+        </li>
+
+        <!-- Dropdown Menu -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false" style="color:#3b4a3e;">
+            Categories
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="categoriesDropdown">
+            <li><a class="dropdown-item" href="cookware.html">Cookware</a></li>
+            <li><a class="dropdown-item" href="#">Refrigeration</a></li>
+            <li><a class="dropdown-item" href="appliances.html">Appliances</a></li>
+            <li><a class="dropdown-item" href="#">Food Storage</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="gallery.html" style="color:#3b4a3e;">Gallery</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html" style="color:#3b4a3e;">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery — HomeChef</title>
+  <meta name="description" content="Responsive gallery page with theme colors #3b4a3e, #a3b18a, white, and black." />
+
+  <style>
+    :root {
+      --dark-green: #3b4a3e;
+      --light-green: #a3b18a;
+      --white: #ffffff;
+      --black: #000000;
+      --card-shadow: 0 8px 24px rgba(0,0,0,0.12);
+      --radius: 12px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--black);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+      padding: 30px;
+    }
+
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo {
+      width: 60px;
+      height: 60px;
+      border-radius: var(--radius);
+      background: var(--dark-green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-weight: 700;
+      font-size: 20px;
+      box-shadow: var(--card-shadow);
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--dark-green);
+    }
+
+    p.lead {
+      margin: 0;
+      color: var(--light-green);
+      font-size: 14px;
+    }
+
+    .controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--light-green);
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+
+    .search input {
+      border: none;
+      outline: none;
+      background: transparent;
+      color: var(--black);
+      font-size: 14px;
+    }
+
+    .filters {
+      display: flex;
+      gap: 8px;
+    }
+
+    .chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--dark-green);
+      background: var(--white);
+      color: var(--dark-green);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .chip.active {
+      background: var(--dark-green);
+      color: var(--white);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--white);
+      box-shadow: var(--card-shadow);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .meta {
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .meta .title {
+      font-weight: 600;
+      color: var(--dark-green);
+    }
+
+    .meta .cat {
+      font-size: 12px;
+      color: var(--light-green);
+    }
+
+    .btn {
+      background: var(--dark-green);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-size: 13px;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: var(--black);
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+    }
+
+    .modal.open { display: flex; }
+
+    .modal .content {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 20px;
+      max-width: 900px;
+      width: 90%;
+      box-shadow: var(--card-shadow);
+    }
+
+    .modal img {
+      width: 100%;
+      border-radius: var(--radius);
+      margin-bottom: 10px;
+    }
+
+    .modal .info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--dark-green);
+    }
+
+    .close {
+      background: var(--light-green);
+      border: none;
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">HC</div>
+        <div>
+          <h1>Gallery</h1>
+          <p class="lead">Explore our curated kitchen collection</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="search">
+          <input id="searchInput" placeholder="Search products..." />
+        </div>
+
+        <div class="filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="cookware">Glass sets</button>
+          <button class="chip" data-filter="appliances">Spoons sets</button>
+          <button class="chip" data-filter="accessories">knife sets</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="gallery" id="gallery">
+      <article class="card" data-category="Glass Sets" data-title="Glass">
+        <img src="images/glass6.webp" alt="Glass">
+        <div class="meta">
+          <div>
+            <div class="title">Glass</div>
+            <div class="cat">Glass sets</div>
+          </div>
+          <button class="btn viewBtn">View</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="Knife sets" data-title="Knife">
+        <img src="images/knife.webp" alt="Knife">
+        <div class="meta">
+          <div>
+            <div class="title">Knife</div>
+            <div class="cat">Knife Sets</div>
+          </div>
+          <button class="btn viewBtn">View</button>
+        </div>
+      </article>
+
+      <article class="card" data-category="Spoon Sets" data-title="Spoon Set">
+        <img src="images/spoon5.jpg" alt="Spoon Set">
+        <div class="meta">
+          <div>
+            <div class="title">Spoon</div>
+            <div class="cat">Spoon Sets</div>
+          </div>
+          <button class="btn viewBtn">View</button>
+        </div>
+      </article>
+    </section>
+  </div>
+
+  <div id="modal" class="modal">
+    <div class="content">
+      <button class="close" id="closeModal">X</button>
+      <img id="modalImg" src="" alt="">
+      <div class="info">
+        <div id="modalTitle"></div>
+        <button class="btn" id="downloadModal">Download</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const chips = document.querySelectorAll('.chip');
+    const gallery = document.getElementById('gallery');
+    const searchInput = document.getElementById('searchInput');
+
+    function applyFilter(filter, query='') {
+      const cards = gallery.querySelectorAll('.card');
+      query = query.toLowerCase();
+      cards.forEach(card => {
+        const cat = card.dataset.category;
+        const title = card.dataset.title.toLowerCase();
+        const matchesFilter = (filter === 'all' || cat === filter);
+        const matchesQuery = title.includes(query);
+        card.style.display = matchesFilter && matchesQuery ? '' : 'none';
+      });
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        applyFilter(chip.dataset.filter, searchInput.value);
+      });
+    });
+
+    searchInput.addEventListener('input', () => {
+      const activeFilter = document.querySelector('.chip.active').dataset.filter;
+      applyFilter(activeFilter, searchInput.value);
+    });
+
+    const modal = document.getElementById('modal');
+    const modalImg = document.getElementById('modalImg');
+    const modalTitle = document.getElementById('modalTitle');
+
+    document.querySelectorAll('.viewBtn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.card');
+        modalImg.src = card.querySelector('img').src;
+        modalTitle.textContent = card.dataset.title;
+        modal.style.display = 'flex';
+      });
+    });
+
+    document.getElementById('closeModal').addEventListener('click', () => {
+      modal.style.display = 'none';
+    });
+  </script>
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>

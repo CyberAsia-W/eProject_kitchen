@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<title>Title</title>
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg" style="background-color: #e4ecdf;">
+  <div class="container-fluid">
+    <!-- Left side logo -->
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.jpg" alt="Logo" style="height: 45px; margin-right: 10px;">
+      <span style="font-weight: 700; color: #3b4a3e;">Kitchen Elegance</span>
+    </a>
+
+    <!-- Mobile toggle button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Right side links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html" style="color:#3b4a3e;">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="about.html" style="color:#3b4a3e;">About</a>
+        </li>
+
+<!-- Categories Dropdown -->
+<li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button"
+    data-bs-toggle="dropdown" aria-expanded="false" style="color:#3b4a3e;">
+    Categories
+  </a>
+  <ul class="dropdown-menu" aria-labelledby="categoriesDropdown" style="min-width: 250px;">
+    
+    <!-- Cookware -->
+    <li>
+      <a class="dropdown-item toggle-sub" href="#" data-target="#cookwareList">Cookware</a>
+      <ul class="submenu list-unstyled ps-3 collapse" id="cookwareList">
+        <li><a class="dropdown-item" href="#">Cooking Pots</a></li>
+        <li><a class="dropdown-item" href="#">Cooking Pans</a></li>
+        <li><a class="dropdown-item" href="#">Frying Pans</a></li>
+        <li><a class="dropdown-item" href="#">Cookware Sets</a></li>
+        <li><a class="dropdown-item" href="#">Handis</a></li>
+        <li><a class="dropdown-item" href="#">Kadais (Karahi)</a></li>
+        <li><a class="dropdown-item" href="#">Grill Pans</a></li>
+        <li><a class="dropdown-item" href="#">Tawas</a></li>
+        <li><a class="dropdown-item" href="#">Egg Poachers</a></li>
+        <li><a class="dropdown-item" href="#">Steamers</a></li>
+      </ul>
+    </li>
+
+    <!-- Refrigeration -->
+    <li>
+      <a class="dropdown-item toggle-sub" href="#" data-target="#refrigerationList">Refrigeration</a>
+      <ul class="submenu list-unstyled ps-3 collapse" id="refrigerationList">
+        <li><a class="dropdown-item" href="#">Freezers</a></li>
+        <li><a class="dropdown-item" href="#">Refrigerators</a></li>
+      </ul>
+    </li>
+
+    <!-- Appliances -->
+    <li>
+      <a class="dropdown-item toggle-sub" href="#" data-target="#appliancesList">Appliances</a>
+      <ul class="submenu list-unstyled ps-3 collapse" id="appliancesList">
+        <li><a class="dropdown-item" href="#">Blenders</a></li>
+        <li><a class="dropdown-item" href="#">Bread Makers</a></li>
+        <li><a class="dropdown-item" href="#">Coffee Makers</a></li>
+        <li><a class="dropdown-item" href="#">Ice-Cream & Sorbet Makers</a></li>
+        <li><a class="dropdown-item" href="#">Electric Kettles</a></li>
+        <li><a class="dropdown-item" href="#">Food Choppers</a></li>
+        <li><a class="dropdown-item" href="#">Toasters</a></li>
+      </ul>
+    </li>
+
+    <!-- Food Storage -->
+    <li>
+      <a class="dropdown-item toggle-sub" href="#" data-target="#storageList">Food Storage</a>
+      <ul class="submenu list-unstyled ps-3 collapse" id="storageList">
+        <li><a class="dropdown-item" href="#">Flasks</a></li>
+        <li><a class="dropdown-item" href="#">Spice Jars</a></li>
+        <li><a class="dropdown-item" href="#">Storage Bags</a></li>
+        <li><a class="dropdown-item" href="#">Lunch Boxes</a></li>
+        <li><a class="dropdown-item" href="#">Vacuum Bottles</a></li>
+      </ul>
+    </li>
+
+  </ul>
+</li>
+
+<!-- CSS -->
+<style>
+.dropdown-item.toggle-sub::after {
+  content: "▸";
+  float: right;
+  transition: transform 0.3s;
+}
+.dropdown-item.toggle-sub.active::after {
+  transform: rotate(90deg);
+}
+.submenu .dropdown-item {
+  font-size: 0.95rem;
+  color: #3b4a3e;
+}
+.dropdown-item:hover {
+  background-color: #e6e1d3;
+  color: #3b4a3e !important;
+}
+</style>
+
+<!-- JS -->
+<script>
+document.querySelectorAll('.toggle-sub').forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(btn.dataset.target);
+    const isOpen = target.classList.contains('show');
+    document.querySelectorAll('.submenu').forEach(sub => sub.classList.remove('show'));
+    document.querySelectorAll('.toggle-sub').forEach(el => el.classList.remove('active'));
+    if (!isOpen) {
+      target.classList.add('show');
+      btn.classList.add('active');
+    }
+  });
+});
+</script>
+
+       
+        <li class="nav-item">
+          <a class="nav-link" href="gallery.html" style="color:#3b4a3e;">Gallery</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html" style="color:#3b4a3e;">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - Kitchen Elegance</title>
+
+  <!-- Bootstrap CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* 🌿 General Page Styling */
+    body {
+      background-color: #d9f3c2; /* soft light green */
+      font-family: 'Poppins', sans-serif;
+      color: #030303;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* 🌿 Navbar */
+    .navbar {
+      padding: 70px 0;
+      background-color: #3b4a3e;
+      color: white;
+      padding: 70px 0;
+      text-align: center;
+      padding: 20px 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .navbar h1 {
+      font-family: 'Georgia', serif;
+      font-size: 2.7rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #e9edc9;
+      margin: 0;
+    }
+
+    /* 🌿 About Section */
+    .about-content {
+      max-width: 900px;
+      margin: 60px auto;
+      background-color: #f8f9f5;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .about-content h4 {
+      color: #a3b18a;
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .about-content p {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .about-content button {
+      background-color: #3b4a3e;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 25px;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .about-content button:hover {
+      background-color: #3b4a3e;
+      transform: scale(1.05);
+    }
+
+    /* 🌿 Product Card Section */
+    .product-section {
+      background-color: #3b4a3e;
+      padding: 70px 0;
+    }
+
+    .card {
+      border: none;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card img {
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(131, 210, 139, 0.2);
+    }
+
+    .card-body h5 {
+      font-weight: bold;
+      color: #050505;
+    }
+
+    .card-body p {
+      font-size: 0.95rem;
+      color: #050505;
+    }
+
+    .btn-warning {
+      background-color: #0f0c03;
+      color: #ffc107;
+      border: none;
+    }
+
+    .btn-warning:hover {
+      background-color: #3b4a3e;
+      color: white;
+    }
+
+    /* 🌿 Footer Styling */
+    footer {
+      background-color: #3b4a3e;
+      color: #f1f1f1;
+      padding: 40px 0 10px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    footer h3 {
+      font-family: 'Georgia', serif;
+      color: #e9edc9;
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+
+    footer p {
+      color: #060606;
+      font-size: 1rem;
+    }
+
+    .social-icons a {
+      color: #f1f1f1;
+      margin: 0 10px;
+      font-size: 1.5rem;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #3b4a3e;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid ;
+      margin-top: 25px;
+      padding-top: 15px;
+      font-size: 0.9rem;
+      color: #cfe1b9;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 🌿 Navbar -->
+  <nav class="navbar">
+    <h1>Kitchen-Elegance</h1>
+  </nav>
+
+  <!-- 🥘 About Section -->
+  <div class="about-content">
+    <h4>About Us</h4>
+    <p>
+      Welcome to <strong>Kitchen-Elegance</strong> — where modern design meets everyday convenience.  
+      We’re passionate about transforming your kitchen into a space that inspires creativity and comfort.
+    </p>
+    <p>
+      <b>Founded in 2024</b>, Kitchen-Elegance brings together innovation and craftsmanship.  
+      Each product is designed to deliver beauty, durability, and performance — helping you cook smarter and happier.
+    </p>
+    <b><i>KEG — short for Kitchen Elegance Group — where elegance begins in the kitchen.</i></b>
+    <br><br>
+    <button>Explore Our Collection</button>
+    <br><br>
+    <h4>“Now, let us show you our most popular products”</h4>
+  </div>
+            
+  <!-- 💚 Product Cards Section -->
+  <section class="product-section">
+    <div class="container">
+      <div class="row justify-content-center g-4 text-center">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/popular.webp" class="card-img-top" alt="Robot Vacuum">
+            <div class="card-body">
+              <h5 class="card-title">Smart Robot Vacuum</h5>
+              <p class="card-text">
+                Effortless cleaning powered by AI navigation — this robot vacuum keeps your floors spotless while you relax.
+              </p>
+              <a href="#" class="btn btn-warning">Like</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/p2.jpeg" class="card-img-top" alt="Blender">
+            <div class="card-body">
+              <h5 class="card-title">High-Performance Blender</h5>
+              <p class="card-text">
+                Create silky smoothies and sauces in seconds — built for power, precision, and quiet performance.
+              </p>
+              <a href="#" class="btn btn-warning">Like</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/p3.webp" class="card-img-top" alt="Smart Tools">
+            <div class="card-body">
+              <h5 class="card-title">Smart Kitchen Tools</h5>
+              <p class="card-text">
+                Upgrade your cooking with intelligent gadgets designed to simplify, speed up, and smarten your daily routine.
+              </p>
+              <a href="#" class="btn btn-warning">Like</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌿 Footer Section -->
+  <footer>
+    <div class="container">
+      <h3>Kitchen-Elegance</h3>
+      <p>Bringing beauty, innovation, and sustainability to every kitchen.</p>
+
+      <div class="social-icons mb-3">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-youtube"></i></a>
+      </div>
+
+      <p>
+        <i class="bi bi-envelope-fill"></i> info@kitchen-elegance.com |
+        <i class="bi bi-telephone-fill"></i> +91 98765 43210
+      </p>
+
+      <div class="footer-bottom">
+        &copy; 2025 Kitchen-Elegance | All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  
+  
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>

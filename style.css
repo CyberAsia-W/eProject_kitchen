@@ -1,0 +1,263 @@
+.navbar {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link:hover, .dropdown-item:hover {
+  color: #c9a227 !important; /* Gold hover */
+}
+
+.dropdown-menu {
+  background-color: #f8f8f5;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dropdown-item {
+  color: #3b4a3e;
+  font-weight: 500;
+}
+
+.dropdown-item:hover {
+  background-color: #e4ecdf;
+}
+
+
+#cart-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #2196f3; /* blue color */
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  font-weight: bold;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease;
+  z-index: 1000;
+}
+
+#cart-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+    .dropdown-item.toggle-sub::after {
+      content: "▸";
+      float: right;
+      transition: transform 0.3s;
+    }
+    .dropdown-item.toggle-sub.active::after {
+      transform: rotate(90deg);
+    }
+    .submenu .dropdown-item {
+      font-size: 0.95rem;
+      color: #3b4a3e;
+    }
+    .dropdown-item:hover {
+      background-color: #e6e1d3;
+      color: #3b4a3e !important;
+    }
+
+    .container, .card, nav, footer {
+  background-color: #A3B18A; /* white sections on sage green background */
+  border-radius: 8px;
+}
+
+/* Discount Section */
+.discount-section {
+  background: linear-gradient(135deg, #d4c59a, #a8b79b);
+  color: #3b4a3e;
+  padding: 80px 10%;
+  border-radius: 20px;
+  margin: 60px auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.discount-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.discount-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.discount-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #3b4a3e;
+}
+
+.discount-text p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.discount-text span {
+  color: #c49b3f;
+  font-weight: bold;
+}
+
+.discount-btn {
+  background: #3b4a3e;
+  color: #fff;
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.discount-btn:hover {
+  background: #c49b3f;
+  color: #3b4a3e;
+}
+
+.discount-image {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.discount-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .discount-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Footer Styling */
+.footer {
+  background-color: #3b4a3e;
+  color: #f4f1ea;
+  padding: 60px 10% 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-about {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  line-height: 1.6;
+  font-size: 14px;
+  color: #e6dfcc;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #c49b3f;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #f4f1ea;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #c49b3f;
+}
+
+.footer-contact p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.footer-contact i {
+  margin-right: 8px;
+  color: #c49b3f;
+}
+
+.social-icons a {
+  color: #f4f1ea;
+  margin-right: 12px;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #c49b3f;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #dcd7c6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-about, .footer-links, .footer-contact {
+    margin-bottom: 20px;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3b4a3e;
+  padding: 15px 40px;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #a3b18a;
+}
+
